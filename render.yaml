@@ -1,0 +1,9 @@
+﻿services:
+  - type: web
+    name: cicd-docker-pipeline
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
